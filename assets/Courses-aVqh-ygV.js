@@ -1,4 +1,4 @@
-import{c as a,j as e}from"./index-Dn0VHBYp.js";import{I as t}from"./ImageWithFallback-BMhp5YP6.js";import{B as r}from"./book-open-B5GopmMb.js";/**
+import{c as a,j as e}from"./index-C1dO4QR7.js";import{I as t}from"./ImageWithFallback-CT3DvVvL.js";import{B as r}from"./book-open-K9Rm3P1o.js";/**
  * @license lucide-react v0.460.0 - ISC
  *
  * This source code is licensed under the ISC license.
